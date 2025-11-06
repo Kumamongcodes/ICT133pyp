@@ -1,0 +1,3 @@
+def question1():
+                print("Hello World")
+question1()
